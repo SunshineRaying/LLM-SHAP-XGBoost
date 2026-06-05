@@ -1,0 +1,184 @@
+{
+  "task": "预测个体是否存在糖尿病或糖尿病前期风险",
+  "model": "XGBoost binary classifier",
+  "decision_threshold": 0.65,
+  "prediction_probability": 0.5089821815490723,
+  "predicted_label": 0,
+  "true_label": 0,
+  "label_definition": {
+    "0": "无糖尿病/糖尿病前期",
+    "1": "有糖尿病或糖尿病前期"
+  },
+  "sample_features": {
+    "HighBP": 1,
+    "HighChol": 1,
+    "CholCheck": 1,
+    "BMI": 28,
+    "Smoker": 0,
+    "Stroke": 0,
+    "HeartDiseaseorAttack": 0,
+    "PhysActivity": 1,
+    "Fruits": 1,
+    "Veggies": 1,
+    "HvyAlcoholConsump": 0,
+    "AnyHealthcare": 1,
+    "NoDocbcCost": 0,
+    "GenHlth": 3,
+    "MentHlth": 0,
+    "PhysHlth": 0,
+    "DiffWalk": 0,
+    "Sex": 1,
+    "Age": 5,
+    "Education": 5,
+    "Income": 8
+  },
+  "global_model_behavior": [
+    {
+      "feature": "GenHlth",
+      "description": "总体健康自评，1 表示极好，5 表示较差",
+      "mean_abs_shap": 0.6458495855331421,
+      "feature_shap_correlation": 0.961067073900818,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "HighBP",
+      "description": "是否有高血压，1 表示有高血压，0 表示无高血压",
+      "mean_abs_shap": 0.4527661800384521,
+      "feature_shap_correlation": 0.9934751449778564,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "BMI",
+      "description": "体重指数 Body Mass Index",
+      "mean_abs_shap": 0.416768878698349,
+      "feature_shap_correlation": 0.866178927008667,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "Age",
+      "description": "年龄分组，数值越大表示年龄组越高",
+      "mean_abs_shap": 0.4126806557178497,
+      "feature_shap_correlation": 0.9296561390327904,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "HighChol",
+      "description": "是否有高胆固醇，1 表示有高胆固醇，0 表示无高胆固醇",
+      "mean_abs_shap": 0.292559415102005,
+      "feature_shap_correlation": 0.9821993126129034,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "Income",
+      "description": "收入水平分组，数值越大表示收入水平越高",
+      "mean_abs_shap": 0.1415989845991134,
+      "feature_shap_correlation": -0.933943802041328,
+      "direction": "特征值越高，通常越降低模型预测的糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "Sex",
+      "description": "性别编码，通常 0 表示女性，1 表示男性",
+      "mean_abs_shap": 0.1292010247707367,
+      "feature_shap_correlation": 0.9115370003740476,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "CholCheck",
+      "description": "过去 5 年是否检查过胆固醇，1 表示检查过，0 表示未检查",
+      "mean_abs_shap": 0.0701147988438606,
+      "feature_shap_correlation": 0.9903063549912644,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "HeartDiseaseorAttack",
+      "description": "是否曾被告知患有冠心病或心肌梗死，1 表示是，0 表示否",
+      "mean_abs_shap": 0.0689907446503639,
+      "feature_shap_correlation": 0.97648541220068,
+      "direction": "特征值越高，通常越推动模型预测为糖尿病/糖尿病前期风险"
+    },
+    {
+      "feature": "MentHlth",
+      "description": "过去 30 天中心理健康不佳的天数",
+      "mean_abs_shap": 0.0572648011147975,
+      "feature_shap_correlation": -0.644727512403655,
+      "direction": "特征值越高，通常越降低模型预测的糖尿病/糖尿病前期风险"
+    }
+  ],
+  "local_sample_explanation": [
+    {
+      "feature": "Age",
+      "description": "年龄分组，数值越大表示年龄组越高",
+      "feature_value": 5,
+      "shap_value": -0.5874431729316711,
+      "effect": "降低模型预测为糖尿病/糖尿病前期高风险的倾向"
+    },
+    {
+      "feature": "HighBP",
+      "description": "是否有高血压，1 表示有高血压，0 表示无高血压",
+      "feature_value": 1,
+      "shap_value": 0.34242409467697144,
+      "effect": "推动模型预测为糖尿病/糖尿病前期高风险"
+    },
+    {
+      "feature": "HighChol",
+      "description": "是否有高胆固醇，1 表示有高胆固醇，0 表示无高胆固醇",
+      "feature_value": 1,
+      "shap_value": 0.2934968173503876,
+      "effect": "推动模型预测为糖尿病/糖尿病前期高风险"
+    },
+    {
+      "feature": "GenHlth",
+      "description": "总体健康自评，1 表示极好，5 表示较差",
+      "feature_value": 3,
+      "shap_value": 0.2455318421125412,
+      "effect": "推动模型预测为糖尿病/糖尿病前期高风险"
+    },
+    {
+      "feature": "Income",
+      "description": "收入水平分组，数值越大表示收入水平越高",
+      "feature_value": 8,
+      "shap_value": -0.18923020362854004,
+      "effect": "降低模型预测为糖尿病/糖尿病前期高风险的倾向"
+    },
+    {
+      "feature": "BMI",
+      "description": "体重指数 Body Mass Index",
+      "feature_value": 28,
+      "shap_value": -0.12599050998687744,
+      "effect": "降低模型预测为糖尿病/糖尿病前期高风险的倾向"
+    },
+    {
+      "feature": "Sex",
+      "description": "性别编码，通常 0 表示女性，1 表示男性",
+      "feature_value": 1,
+      "shap_value": 0.05553937703371048,
+      "effect": "推动模型预测为糖尿病/糖尿病前期高风险"
+    },
+    {
+      "feature": "DiffWalk",
+      "description": "是否行走或爬楼困难，1 表示是，0 表示否",
+      "feature_value": 0,
+      "shap_value": -0.043100517243146896,
+      "effect": "降低模型预测为糖尿病/糖尿病前期高风险的倾向"
+    },
+    {
+      "feature": "MentHlth",
+      "description": "过去 30 天中心理健康不佳的天数",
+      "feature_value": 0,
+      "shap_value": 0.038839370012283325,
+      "effect": "推动模型预测为糖尿病/糖尿病前期高风险"
+    },
+    {
+      "feature": "HeartDiseaseorAttack",
+      "description": "是否曾被告知患有冠心病或心肌梗死，1 表示是，0 表示否",
+      "feature_value": 0,
+      "shap_value": -0.03834381699562073,
+      "effect": "降低模型预测为糖尿病/糖尿病前期高风险的倾向"
+    }
+  ],
+  "important_notes": [
+    "SHAP 值解释的是模型预测逻辑，不代表真实医学因果关系。",
+    "本报告不能替代医生诊断。",
+    "如果预测标签与真实标签不一致，应作为误判或需人工复核的样本进一步分析。"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "best_threshold": 0.65,
+  "model_name": "XGBoost",
+  "task": "Diabetes or prediabetes risk prediction",
+  "dataset": "CDC Diabetes Health Indicators",
+  "full_dataset_size": 253680,
+  "train_size": 202944,
+  "test_size": 50736,
+  "shap_sample_size": 3000,
+  "positive_label": 1,
+  "negative_label": 0,
+  "note": "模型训练与测试使用完整数据集；SHAP 全局解释从测试集中随机抽取部分样本以降低计算开销。"
+}
